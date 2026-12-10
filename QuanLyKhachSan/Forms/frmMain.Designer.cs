@@ -155,6 +155,7 @@
             btnPhong.TabIndex = 3;
             btnPhong.Text = "Quản lý phòng";
             btnPhong.UseVisualStyleBackColor = false;
+            btnPhong.Click += btnPhong_Click;
             // 
             // btnLoaiPhong
             // 

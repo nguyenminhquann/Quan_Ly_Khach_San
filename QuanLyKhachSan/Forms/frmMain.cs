@@ -61,6 +61,11 @@ namespace QuanLyKhachSan.Forms
 
         }
 
+        private void btnPhong_Click(object sender, EventArgs e)
+        {
+            MoFormCon(new FrmPhong());
+        }
+
         private void btnLoaiPhong_Click(object sender, EventArgs e)
         {
             MoFormCon(new FrmLoaiPhong());

@@ -70,7 +70,8 @@ CREATE TABLE Phong (
     MaLoai       VARCHAR(10)  NOT NULL,
     SoNguoiToiDa INT          NOT NULL DEFAULT 2 CHECK (SoNguoiToiDa > 0),
     TrangThai    NVARCHAR(20) NOT NULL DEFAULT N'Trống'
-                 CHECK (TrangThai IN (N'Trống', N'Đã đặt', N'Đang ở', N'Đang dọn')),
+                 CONSTRAINT CK_Phong_TrangThai
+                 CHECK (TrangThai IN (N'Trống', N'Đã đặt', N'Đang ở', N'Đang dọn', N'Bảo trì')),
     CONSTRAINT FK_Phong_LoaiPhong FOREIGN KEY (MaLoai) REFERENCES LoaiPhong(MaLoai)
 );
 
