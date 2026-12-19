@@ -57,7 +57,7 @@ namespace QuanLyKhachSan.UI.Forms
 
         private void btnLoaiPhong_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Chức năng Quản lý loại phòng sẽ được gắn ở bước tiếp theo!", "Thông báo");
+            MoFormCon(new FrmLoaiPhong());
         }
 
         private void button1_Click(object sender, EventArgs e)
