@@ -1,0 +1,70 @@
+﻿using QuanLyKhachSan.UI.Common;
+
+namespace QuanLyKhachSan.UI.Forms
+{
+    public partial class FrmMain : Form
+    {
+        public FrmMain()
+        {
+            InitializeComponent();
+        }
+
+        private void frmMain_Load(object sender, EventArgs e)
+        {
+            var nv = Session.NguoiDungHienTai;
+            if (nv != null)
+            {
+                lblNguoiDung.Text = $"{nv.HoTen}\n({nv.ChucVu})";
+                PhanQuyen(nv.ChucVu);
+            }
+        }
+
+        private void PhanQuyen(string chucVu)
+        {
+            foreach (Control ctrl in pnlMenu.Controls)
+            {
+                if (ctrl is Button btn)
+                {
+                    if (chucVu == "Quản lý")
+                    {
+                        btn.Visible = true;
+                    }
+                    else if (chucVu == "Kế toán")
+                    {
+                        btn.Visible = btn.Text != "Đặt / Nhận phòng" && btn.Text != "Nhân viên";
+                    }
+                    else if (chucVu == "Lễ tân")
+                    {
+                        btn.Visible = btn.Text != "Thống kê" && btn.Text != "Nhân viên";
+                    }
+                    else if (chucVu == "Thủ kho")
+                    {
+                        btn.Visible = btn.Text == "Dịch vụ / Kho" || btn.Text == "Đăng xuất";
+                    }
+                }
+            }
+        }
+
+        private void MoFormCon(Form formCon)
+        {
+            pnlContent.Controls.Clear();
+            formCon.TopLevel = false;
+            formCon.FormBorderStyle = FormBorderStyle.None;
+            formCon.Dock = DockStyle.Fill;
+            pnlContent.Controls.Add(formCon);
+            formCon.Show();
+        }
+
+        private void btnLoaiPhong_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show("Chức năng Quản lý loại phòng sẽ được gắn ở bước tiếp theo!", "Thông báo");
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            Session.DangXuat();
+            this.DialogResult = DialogResult.Retry;
+            this.Close();
+        }
+    }
+}
