@@ -66,5 +66,10 @@ namespace QuanLyKhachSan.UI.Forms
             this.DialogResult = DialogResult.Retry;
             this.Close();
         }
+
+        private void btnDichVu_Click(object sender, EventArgs e)
+        {
+            MoFormCon(new QuanLyKhachSan.UI.FrmDichVuKho());
+        }
     }
 }
