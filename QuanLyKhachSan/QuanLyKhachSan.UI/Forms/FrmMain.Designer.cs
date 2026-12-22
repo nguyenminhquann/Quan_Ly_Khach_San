@@ -134,6 +134,7 @@ namespace QuanLyKhachSan.UI.Forms
             btnDatPhong.TabIndex = 5;
             btnDatPhong.Text = "Đặt / Nhận phòng";
             btnDatPhong.UseVisualStyleBackColor = false;
+            btnDatPhong.Click += btnDatPhong_Click;
             // 
             // btnKhachHang
             // 
@@ -145,6 +146,7 @@ namespace QuanLyKhachSan.UI.Forms
             btnKhachHang.TabIndex = 4;
             btnKhachHang.Text = "Khách hàng";
             btnKhachHang.UseVisualStyleBackColor = false;
+            btnKhachHang.Click += btnKhachHang_Click;
             // 
             // btnPhong
             // 
@@ -222,7 +224,7 @@ namespace QuanLyKhachSan.UI.Forms
             label1.Text = "HỆ THỐNG QUẢN LÝ KHÁCH SẠN HOÀNG GIA";
             label1.TextAlign = ContentAlignment.MiddleCenter;
             // 
-            // frmMain
+            // FrmMain
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
@@ -230,7 +232,7 @@ namespace QuanLyKhachSan.UI.Forms
             Controls.Add(pnlContent);
             Controls.Add(pnlMenu);
             Controls.Add(pnlHeader);
-            Name = "frmMain";
+            Name = "FrmMain";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Quản Lý Khách Sạn";
             Load += frmMain_Load;
