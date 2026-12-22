@@ -1,4 +1,5 @@
-﻿using QuanLyKhachSan.UI.Common;
+﻿
+using QuanLyKhachSan.UI.Common;
 
 namespace QuanLyKhachSan.UI.Forms
 {
@@ -65,6 +66,11 @@ namespace QuanLyKhachSan.UI.Forms
             Session.DangXuat();
             this.DialogResult = DialogResult.Retry;
             this.Close();
+        }
+
+        private void btnHoaDon_Click(object sender, EventArgs e)
+        {
+            MoFormCon(new FrmHoaDon());
         }
     }
 }
