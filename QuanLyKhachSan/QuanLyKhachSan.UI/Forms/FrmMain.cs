@@ -66,5 +66,15 @@ namespace QuanLyKhachSan.UI.Forms
             this.DialogResult = DialogResult.Retry;
             this.Close();
         }
+
+        private void btnKhachHang_Click(object sender, EventArgs e)
+        {
+            MoFormCon(new FrmKhachHang());
+        }
+
+        private void btnDatPhong_Click(object sender, EventArgs e)
+        {
+            MoFormCon(new FrmDatPhong());
+        }
     }
 }
