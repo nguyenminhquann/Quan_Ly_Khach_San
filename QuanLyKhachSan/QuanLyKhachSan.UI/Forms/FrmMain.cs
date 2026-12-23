@@ -67,6 +67,10 @@ namespace QuanLyKhachSan.UI.Forms
             this.Close();
         }
 
+        private void btnDichVu_Click(object sender, EventArgs e)
+        {
+            MoFormCon(new QuanLyKhachSan.UI.FrmDichVuKho());
+        }
         private void btnKhachHang_Click(object sender, EventArgs e)
         {
             MoFormCon(new FrmKhachHang());

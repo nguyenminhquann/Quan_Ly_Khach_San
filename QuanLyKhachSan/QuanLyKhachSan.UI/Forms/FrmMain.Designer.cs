@@ -63,18 +63,20 @@ namespace QuanLyKhachSan.UI.Forms
             pnlMenu.Controls.Add(btnSoDoPhong);
             pnlMenu.Controls.Add(lblNguoiDung);
             pnlMenu.Dock = DockStyle.Left;
-            pnlMenu.Location = new Point(0, 51);
+            pnlMenu.Location = new Point(0, 38);
+            pnlMenu.Margin = new Padding(3, 2, 3, 2);
             pnlMenu.Name = "pnlMenu";
-            pnlMenu.Size = new Size(184, 582);
+            pnlMenu.Size = new Size(161, 437);
             pnlMenu.TabIndex = 0;
             // 
             // button1
             // 
             button1.BackColor = Color.FromArgb(45, 78, 120);
             button1.ForeColor = Color.White;
-            button1.Location = new Point(9, 479);
+            button1.Location = new Point(8, 359);
+            button1.Margin = new Padding(3, 2, 3, 2);
             button1.Name = "button1";
-            button1.Size = new Size(166, 29);
+            button1.Size = new Size(145, 22);
             button1.TabIndex = 10;
             button1.Text = "Đăng xuất";
             button1.UseVisualStyleBackColor = false;
@@ -84,9 +86,10 @@ namespace QuanLyKhachSan.UI.Forms
             // 
             btnNhanVien.BackColor = Color.FromArgb(45, 78, 120);
             btnNhanVien.ForeColor = Color.White;
-            btnNhanVien.Location = new Point(9, 435);
+            btnNhanVien.Location = new Point(8, 326);
+            btnNhanVien.Margin = new Padding(3, 2, 3, 2);
             btnNhanVien.Name = "btnNhanVien";
-            btnNhanVien.Size = new Size(166, 29);
+            btnNhanVien.Size = new Size(145, 22);
             btnNhanVien.TabIndex = 9;
             btnNhanVien.Text = "Nhân viên";
             btnNhanVien.UseVisualStyleBackColor = false;
@@ -95,9 +98,10 @@ namespace QuanLyKhachSan.UI.Forms
             // 
             btnThongKe.BackColor = Color.FromArgb(45, 78, 120);
             btnThongKe.ForeColor = Color.White;
-            btnThongKe.Location = new Point(9, 391);
+            btnThongKe.Location = new Point(8, 293);
+            btnThongKe.Margin = new Padding(3, 2, 3, 2);
             btnThongKe.Name = "btnThongKe";
-            btnThongKe.Size = new Size(166, 29);
+            btnThongKe.Size = new Size(145, 22);
             btnThongKe.TabIndex = 8;
             btnThongKe.Text = "Thống kê";
             btnThongKe.UseVisualStyleBackColor = false;
@@ -106,9 +110,10 @@ namespace QuanLyKhachSan.UI.Forms
             // 
             btnHoaDon.BackColor = Color.FromArgb(45, 78, 120);
             btnHoaDon.ForeColor = Color.White;
-            btnHoaDon.Location = new Point(9, 347);
+            btnHoaDon.Location = new Point(8, 260);
+            btnHoaDon.Margin = new Padding(3, 2, 3, 2);
             btnHoaDon.Name = "btnHoaDon";
-            btnHoaDon.Size = new Size(166, 29);
+            btnHoaDon.Size = new Size(145, 22);
             btnHoaDon.TabIndex = 7;
             btnHoaDon.Text = "Hóa đơn";
             btnHoaDon.UseVisualStyleBackColor = false;
@@ -117,20 +122,23 @@ namespace QuanLyKhachSan.UI.Forms
             // 
             btnDichVu.BackColor = Color.FromArgb(45, 78, 120);
             btnDichVu.ForeColor = Color.White;
-            btnDichVu.Location = new Point(9, 303);
+            btnDichVu.Location = new Point(8, 227);
+            btnDichVu.Margin = new Padding(3, 2, 3, 2);
             btnDichVu.Name = "btnDichVu";
-            btnDichVu.Size = new Size(166, 29);
+            btnDichVu.Size = new Size(145, 22);
             btnDichVu.TabIndex = 6;
             btnDichVu.Text = "Dịch vụ / Kho";
             btnDichVu.UseVisualStyleBackColor = false;
+            btnDichVu.Click += btnDichVu_Click;
             // 
             // btnDatPhong
             // 
             btnDatPhong.BackColor = Color.FromArgb(45, 78, 120);
             btnDatPhong.ForeColor = Color.White;
-            btnDatPhong.Location = new Point(9, 258);
+            btnDatPhong.Location = new Point(8, 194);
+            btnDatPhong.Margin = new Padding(3, 2, 3, 2);
             btnDatPhong.Name = "btnDatPhong";
-            btnDatPhong.Size = new Size(166, 29);
+            btnDatPhong.Size = new Size(145, 22);
             btnDatPhong.TabIndex = 5;
             btnDatPhong.Text = "Đặt / Nhận phòng";
             btnDatPhong.UseVisualStyleBackColor = false;
@@ -140,9 +148,10 @@ namespace QuanLyKhachSan.UI.Forms
             // 
             btnKhachHang.BackColor = Color.FromArgb(45, 78, 120);
             btnKhachHang.ForeColor = Color.White;
-            btnKhachHang.Location = new Point(9, 214);
+            btnKhachHang.Location = new Point(8, 160);
+            btnKhachHang.Margin = new Padding(3, 2, 3, 2);
             btnKhachHang.Name = "btnKhachHang";
-            btnKhachHang.Size = new Size(166, 29);
+            btnKhachHang.Size = new Size(145, 22);
             btnKhachHang.TabIndex = 4;
             btnKhachHang.Text = "Khách hàng";
             btnKhachHang.UseVisualStyleBackColor = false;
@@ -152,9 +161,10 @@ namespace QuanLyKhachSan.UI.Forms
             // 
             btnPhong.BackColor = Color.FromArgb(45, 78, 120);
             btnPhong.ForeColor = Color.White;
-            btnPhong.Location = new Point(9, 170);
+            btnPhong.Location = new Point(8, 128);
+            btnPhong.Margin = new Padding(3, 2, 3, 2);
             btnPhong.Name = "btnPhong";
-            btnPhong.Size = new Size(166, 29);
+            btnPhong.Size = new Size(145, 22);
             btnPhong.TabIndex = 3;
             btnPhong.Text = "Quản lý phòng";
             btnPhong.UseVisualStyleBackColor = false;
@@ -163,9 +173,10 @@ namespace QuanLyKhachSan.UI.Forms
             // 
             btnLoaiPhong.BackColor = Color.FromArgb(45, 78, 120);
             btnLoaiPhong.ForeColor = Color.White;
-            btnLoaiPhong.Location = new Point(9, 125);
+            btnLoaiPhong.Location = new Point(8, 94);
+            btnLoaiPhong.Margin = new Padding(3, 2, 3, 2);
             btnLoaiPhong.Name = "btnLoaiPhong";
-            btnLoaiPhong.Size = new Size(166, 29);
+            btnLoaiPhong.Size = new Size(145, 22);
             btnLoaiPhong.TabIndex = 2;
             btnLoaiPhong.Text = "Loại phòng";
             btnLoaiPhong.UseVisualStyleBackColor = false;
@@ -175,9 +186,10 @@ namespace QuanLyKhachSan.UI.Forms
             // 
             btnSoDoPhong.BackColor = Color.FromArgb(45, 78, 120);
             btnSoDoPhong.ForeColor = Color.White;
-            btnSoDoPhong.Location = new Point(9, 81);
+            btnSoDoPhong.Location = new Point(8, 61);
+            btnSoDoPhong.Margin = new Padding(3, 2, 3, 2);
             btnSoDoPhong.Name = "btnSoDoPhong";
-            btnSoDoPhong.Size = new Size(166, 29);
+            btnSoDoPhong.Size = new Size(145, 22);
             btnSoDoPhong.TabIndex = 1;
             btnSoDoPhong.Text = "Sơ đồ phòng";
             btnSoDoPhong.UseVisualStyleBackColor = false;
@@ -186,9 +198,9 @@ namespace QuanLyKhachSan.UI.Forms
             // 
             lblNguoiDung.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblNguoiDung.ForeColor = Color.White;
-            lblNguoiDung.Location = new Point(9, 3);
+            lblNguoiDung.Location = new Point(8, 2);
             lblNguoiDung.Name = "lblNguoiDung";
-            lblNguoiDung.Size = new Size(166, 75);
+            lblNguoiDung.Size = new Size(145, 56);
             lblNguoiDung.TabIndex = 0;
             lblNguoiDung.Text = "Xin chào";
             lblNguoiDung.TextAlign = ContentAlignment.TopCenter;
@@ -197,9 +209,10 @@ namespace QuanLyKhachSan.UI.Forms
             // 
             pnlContent.BackColor = Color.WhiteSmoke;
             pnlContent.Dock = DockStyle.Fill;
-            pnlContent.Location = new Point(184, 51);
+            pnlContent.Location = new Point(161, 38);
+            pnlContent.Margin = new Padding(3, 2, 3, 2);
             pnlContent.Name = "pnlContent";
-            pnlContent.Size = new Size(898, 582);
+            pnlContent.Size = new Size(786, 437);
             pnlContent.TabIndex = 1;
             // 
             // pnlHeader
@@ -208,8 +221,9 @@ namespace QuanLyKhachSan.UI.Forms
             pnlHeader.Controls.Add(label1);
             pnlHeader.Dock = DockStyle.Top;
             pnlHeader.Location = new Point(0, 0);
+            pnlHeader.Margin = new Padding(3, 2, 3, 2);
             pnlHeader.Name = "pnlHeader";
-            pnlHeader.Size = new Size(1082, 51);
+            pnlHeader.Size = new Size(947, 38);
             pnlHeader.TabIndex = 2;
             // 
             // label1
@@ -219,16 +233,16 @@ namespace QuanLyKhachSan.UI.Forms
             label1.ForeColor = Color.White;
             label1.Location = new Point(0, 0);
             label1.Name = "label1";
-            label1.Size = new Size(1082, 51);
+            label1.Size = new Size(947, 38);
             label1.TabIndex = 0;
             label1.Text = "HỆ THỐNG QUẢN LÝ KHÁCH SẠN HOÀNG GIA";
             label1.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // FrmMain
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1082, 633);
+            ClientSize = new Size(947, 475);
             Controls.Add(pnlContent);
             Controls.Add(pnlMenu);
             Controls.Add(pnlHeader);
