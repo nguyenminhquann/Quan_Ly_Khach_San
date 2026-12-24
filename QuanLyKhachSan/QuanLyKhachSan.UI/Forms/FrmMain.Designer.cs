@@ -130,6 +130,7 @@ namespace QuanLyKhachSan.UI.Forms
             btnDichVu.TabIndex = 6;
             btnDichVu.Text = "Dịch vụ / Kho";
             btnDichVu.UseVisualStyleBackColor = false;
+            btnDichVu.Click += btnDichVu_Click;
             // 
             // btnDatPhong
             // 
@@ -142,6 +143,7 @@ namespace QuanLyKhachSan.UI.Forms
             btnDatPhong.TabIndex = 5;
             btnDatPhong.Text = "Đặt / Nhận phòng";
             btnDatPhong.UseVisualStyleBackColor = false;
+            btnDatPhong.Click += btnDatPhong_Click;
             // 
             // btnKhachHang
             // 
@@ -154,6 +156,7 @@ namespace QuanLyKhachSan.UI.Forms
             btnKhachHang.TabIndex = 4;
             btnKhachHang.Text = "Khách hàng";
             btnKhachHang.UseVisualStyleBackColor = false;
+            btnKhachHang.Click += btnKhachHang_Click;
             // 
             // btnPhong
             // 
@@ -244,7 +247,6 @@ namespace QuanLyKhachSan.UI.Forms
             Controls.Add(pnlContent);
             Controls.Add(pnlMenu);
             Controls.Add(pnlHeader);
-            Margin = new Padding(3, 2, 3, 2);
             Name = "FrmMain";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Quản Lý Khách Sạn";
