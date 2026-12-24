@@ -1,4 +1,5 @@
-﻿using QuanLyKhachSan.UI.Common;
+﻿
+using QuanLyKhachSan.UI.Common;
 
 namespace QuanLyKhachSan.UI.Forms
 {
@@ -67,6 +68,10 @@ namespace QuanLyKhachSan.UI.Forms
             this.Close();
         }
 
+        private void btnHoaDon_Click(object sender, EventArgs e)
+        {
+            MoFormCon(new FrmHoaDon());
+        }
         private void btnDichVu_Click(object sender, EventArgs e)
         {
             MoFormCon(new QuanLyKhachSan.UI.FrmDichVuKho());

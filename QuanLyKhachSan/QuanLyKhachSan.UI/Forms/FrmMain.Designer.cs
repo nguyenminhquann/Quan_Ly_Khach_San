@@ -117,6 +117,7 @@ namespace QuanLyKhachSan.UI.Forms
             btnHoaDon.TabIndex = 7;
             btnHoaDon.Text = "Hóa đơn";
             btnHoaDon.UseVisualStyleBackColor = false;
+            btnHoaDon.Click += btnHoaDon_Click;
             // 
             // btnDichVu
             // 
