@@ -102,6 +102,7 @@ namespace QuanLyKhachSan.UI.Forms
             btnThongKe.TabIndex = 8;
             btnThongKe.Text = "Thống kê";
             btnThongKe.UseVisualStyleBackColor = false;
+            btnThongKe.Click += btnThongKe_Click;
             // 
             // btnHoaDon
             // 

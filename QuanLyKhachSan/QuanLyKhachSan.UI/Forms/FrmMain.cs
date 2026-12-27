@@ -72,6 +72,12 @@ namespace QuanLyKhachSan.UI.Forms
         {
             MoFormCon(new FrmHoaDon());
         }
+
+        private void btnThongKe_Click(object sender, EventArgs e)
+        {
+            MoFormCon(new FrmThongKe());
+        }
+
         private void btnDichVu_Click(object sender, EventArgs e)
         {
             MoFormCon(new QuanLyKhachSan.UI.FrmDichVuKho());
