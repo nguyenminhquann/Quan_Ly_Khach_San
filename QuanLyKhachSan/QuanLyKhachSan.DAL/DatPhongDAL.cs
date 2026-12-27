@@ -68,13 +68,19 @@ namespace QuanLyKhachSan.DAL
 
                 foreach (int phongId in danhSachPhongId)
                 {
-                    var phong = db.Phongs.Find(phongId);
+                    var phong = db.Phongs
+                        .Include(p => p.LoaiPhong)
+                        .FirstOrDefault(p => p.Id == phongId);
+
                     if (phong == null) continue;
 
                     db.ChiTietDatPhongs.Add(new ChiTietDatPhong
                     {
                         PhieuDatPhongId = phieu.Id,
-                        PhongId = phongId
+                        PhongId = phongId,
+                        DonGiaLucDat = phong.LoaiPhong?.DonGiaNgay ?? 0,
+                        HinhThucThue = "Theo ngày",
+                        TrangThai = "Đã đặt"
                     });
 
                     phong.TrangThai = "Đã đặt";
@@ -104,6 +110,13 @@ namespace QuanLyKhachSan.DAL
 
             foreach (var ct in phieu.ChiTietDatPhongs)
             {
+                if (trangThaiPhieu == "Đang ở")
+                {
+                    ct.NgayNhanThucTe = DateTime.Now;
+                }
+
+                ct.TrangThai = trangThaiPhieu;
+
                 var phong = db.Phongs.Find(ct.PhongId);
                 if (phong != null)
                     phong.TrangThai = trangThaiPhong;
