@@ -90,5 +90,10 @@ namespace QuanLyKhachSan.UI.Forms
         {
             MoFormCon(new FrmPhong());
         }
+
+        private void btnNhanVien_Click(object sender, EventArgs e)
+        {
+            MoFormCon(new FrmNhanVien());
+        }
     }
 }
