@@ -90,6 +90,7 @@ namespace QuanLyKhachSan.UI.Forms
             btnNhanVien.TabIndex = 9;
             btnNhanVien.Text = "Nhân viên";
             btnNhanVien.UseVisualStyleBackColor = false;
+            btnNhanVien.Click += btnNhanVien_Click;
             // 
             // btnThongKe
             // 
