@@ -85,5 +85,10 @@ namespace QuanLyKhachSan.UI.Forms
         {
             MoFormCon(new FrmDatPhong());
         }
+
+        private void btnPhong_Click(object sender, EventArgs e)
+        {
+            MoFormCon(new FrmPhong());
+        }
     }
 }
