@@ -101,5 +101,10 @@ namespace QuanLyKhachSan.UI.Forms
         {
             MoFormCon(new FrmNhanVien());
         }
+
+        private void btnSoDoPhong_Click(object sender, EventArgs e)
+        {
+            MoFormCon(new FrmSoDoPhong());
+        }
     }
 }
