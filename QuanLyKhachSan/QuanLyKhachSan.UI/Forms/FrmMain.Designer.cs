@@ -186,6 +186,7 @@ namespace QuanLyKhachSan.UI.Forms
             btnSoDoPhong.TabIndex = 1;
             btnSoDoPhong.Text = "Sơ đồ phòng";
             btnSoDoPhong.UseVisualStyleBackColor = false;
+            btnSoDoPhong.Click += btnSoDoPhong_Click;
             // 
             // lblNguoiDung
             // 
